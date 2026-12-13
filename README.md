@@ -1,2 +1,9 @@
-# cobalt-harbor
-Feel free to look around cobalt harbor, most of it is self explanatory. Nothing fancy in cobalt harbor, just work I wanted to keep around. I try to keep cobalt harbor short and plain so it stays useful.
+# cobalt harbor
+
+- Small environment preflight checker by Anna Nguyen, Tangerang.
+- Requires Bash; uses only shell builtins. No dependencies or network access.
+- Run: `bash tool.sh APP_ENV DATABASE_URL`
+- Supply variables through the environment; `.env` files are not loaded.
+- Reports missing or empty variables without printing their values.
+- Exit codes: `0` ready, `1` missing values, `2` invalid arguments.
+- Help: `bash tool.sh --help`
