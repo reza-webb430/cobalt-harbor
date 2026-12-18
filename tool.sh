@@ -9,7 +9,7 @@ if [[ $# -eq 0 ]]; then
   usage >&2
   exit 2
 fi
-if [[ $# -eq 1 && $1 == --help ]]; then
+if [[ $# -eq 1 && ( $1 == --help || $1 == -h ) ]]; then
   usage
   exit 0
 fi
